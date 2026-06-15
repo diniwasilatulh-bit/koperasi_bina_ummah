@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Koperasi Syariah Bina Ummah</title>
+
+<meta name="description" content="Koperasi Syariah Bina Ummah - Solusi keuangan syariah yang amanah, transparan, dan profesional.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:#f8fafc;
+}
+
+h1,h2,h3,h4{
+  font-family:'Poppins',sans-serif;
+}
+
+.hero{
+  background:
+  linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+  url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1600&q=80');
+  background-size:cover;
+  background-position:center;
+}
+
+.card-hover{
+  transition:.3s;
+}
+
+.card-hover:hover{
+  transform:translateY(-8px);
+}
+
+.floating{
+  animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-10px)}
+}
+
+details summary{
+  cursor:pointer;
+  font-weight:600;
+}
+
+details[open]{
+  background:#fff;
+}
+
+iframe{
+  border:0;
+}
+
+.nav-link:hover{
+  color:#16a34a;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav class="fixed top-0 w-full bg-white shadow-md z-50">
+
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+    <a href="#" class="text-2xl font-bold text-green-700">
+      Bina Ummah
+    </a>
+
+    <div class="hidden md:flex gap-8 font-medium">
+
+      <a href="#tentang" class="nav-link">Tentang</a>
+      <a href="#produk" class="nav-link">Produk</a>
+      <a href="#simulasi" class="nav-link">Simulasi</a>
+      <a href="#faq" class="nav-link">FAQ</a>
+      <a href="#kontak" class="nav-link">Kontak</a>
+
+    </div>
+
+    <a href="https://wa.me/6285351722909"
+       target="_blank"
+       class="hidden md:block bg-green-600 hover:bg-green-700 text-white px-5 py-3 rounded-full font-semibold transition">
+
+      Daftar Anggota
+
+    </a>
+
+  </div>
+
+</nav>
+
+<section class="hero min-h-screen flex items-center text-white">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="max-w-3xl" data-aos="fade-up">
+
+      <span class="bg-yellow-500 text-black px-4 py-2 rounded-full font-semibold text-sm">
+        Koperasi Syariah Modern
+      </span>
+
+      <h1 class="text-5xl md:text-7xl font-extrabold mt-6 leading-tight">
+
+        Berkembang Bersama
+        <span class="text-green-400">Dalam Kebaikan</span>
+
+      </h1>
+
+      <p class="mt-6 text-lg text-slate-200 leading-relaxed">
+
+        Solusi keuangan syariah yang amanah, transparan, dan profesional untuk meningkatkan kesejahteraan anggota serta mendukung pertumbuhan UMKM.
+
+      </p>
+
+      <div class="mt-10 flex flex-wrap gap-4">
+
+        <a href="#produk"
+           class="bg-green-600 hover:bg-green-700 px-8 py-4 rounded-full font-semibold transition">
+
+          Lihat Produk
+
+        </a>
+
+        <a href="https://wa.me/6285351722909"
+           target="_blank"
+           class="border border-white hover:bg-white hover:text-black px-8 py-4 rounded-full font-semibold transition">
+
+          Konsultasi Gratis
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="py-20 bg-white">
+
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-4 gap-6">
+
+    <div class="bg-slate-100 rounded-3xl p-8 text-center card-hover">
+      <h2 class="text-4xl font-bold text-green-700">1000+</h2>
+      <p class="mt-2">Anggota</p>
+    </div>
+
+    <div class="bg-slate-100 rounded-3xl p-8 text-center card-hover">
+      <h2 class="text-4xl font-bold text-green-700">300+</h2>
+      <p class="mt-2">UMKM Binaan</p>
+    </div>
+
+    <div class="bg-slate-100 rounded-3xl p-8 text-center card-hover">
+      <h2 class="text-4xl font-bold text-green-700">Rp5 Miliar</h2>
+      <p class="mt-2">Pembiayaan Tersalurkan</p>
+    </div>
+
+    <div class="bg-slate-100 rounded-3xl p-8 text-center card-hover">
+      <h2 class="text-4xl font-bold text-green-700">95%</h2>
+      <p class="mt-2">Kepuasan Anggota</p>
+    </div>
+
+  </div>
+
+</section>
+
+<section id="tentang" class="py-24">
+
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1000&q=80"
+         class="rounded-3xl shadow-xl"
+         data-aos="fade-right">
+
+    <div data-aos="fade-left">
+
+      <span class="text-green-700 font-semibold">
+        Tentang Kami
+      </span>
+
+      <h2 class="text-4xl font-bold mt-3 text-slate-800">
+
+        Amanah, Transparan, dan Berbasis Syariah
+
+      </h2>
+
+      <p class="mt-6 text-slate-600 leading-relaxed">
+
+        Koperasi Syariah Bina Ummah hadir sebagai mitra keuangan berbasis syariah yang berkomitmen meningkatkan kesejahteraan anggota melalui layanan simpanan dan pembiayaan yang adil, profesional, dan bebas riba.
+
+      </p>
+
+      <div class="mt-8 space-y-4">
+
+        <div class="flex gap-3">
+          <i class="fa-solid fa-circle-check text-green-600 mt-1"></i>
+          <p>Transaksi sesuai prinsip syariah.</p>
+        </div>
+
+        <div class="flex gap-3">
+          <i class="fa-solid fa-circle-check text-green-600 mt-1"></i>
+          <p>Mendukung pertumbuhan UMKM.</p>
+        </div>
+
+        <div class="flex gap-3">
+          <i class="fa-solid fa-circle-check text-green-600 mt-1"></i>
+          <p>Meningkatkan literasi keuangan anggota.</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="produk" class="py-24 bg-white">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center mb-16">
+
+      <h2 class="text-4xl font-bold text-slate-800">
+        Produk Unggulan
+      </h2>
+
+      <p class="mt-4 text-slate-500">
+        Solusi keuangan syariah untuk berbagai kebutuhan.
+      </p>
+
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+      <div class="bg-slate-50 p-8 rounded-3xl shadow-sm card-hover">
+
+        <i class="fa-solid fa-wallet text-4xl text-green-600"></i>
+
+        <h3 class="text-xl font-bold mt-6">
+          BU Simpan Berkah
+        </h3>
+
+        <p class="mt-3 text-slate-600">
+          Tabungan anggota berbasis akad wadiah.
+        </p>
+
+      </div>
+
+      <div class="bg-slate-50 p-8 rounded-3xl shadow-sm card-hover">
+
+        <i class="fa-solid fa-chart-line text-4xl text-yellow-500"></i>
+
+        <h3 class="text-xl font-bold mt-6">
+          BU Naik Kelas
+        </h3>
+
+        <p class="mt-3 text-slate-600">
+          Pembiayaan UMKM dengan akad murabahah, mudharabah, dan musyarakah.
+        </p>
+
+      </div>
+
+      <div class="bg-slate-50 p-8 rounded-3xl shadow-sm card-hover">
+
+        <i class="fa-solid fa-kaaba text-4xl text-green-600"></i>
+
+        <h3 class="text-xl font-bold mt-6">
+          BU Baitullah
+        </h3>
+
+        <p class="mt-3 text-slate-600">
+          Tabungan haji dan umrah berbasis akad mudharabah.
+        </p>
+
+      </div>
+
+      <div class="bg-slate-50 p-8 rounded-3xl shadow-sm card-hover">
+
+        <i class="fa-solid fa-graduation-cap text-4xl text-yellow-500"></i>
+
+        <h3 class="text-xl font-bold mt-6">
+          BU Cendekia
+        </h3>
+
+        <p class="mt-3 text-slate-600">
+          Pembiayaan pendidikan yang aman dan terencana.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="simulasi" class="py-24">
+
+  <div class="max-w-3xl mx-auto px-6">
+
+    <div class="bg-white rounded-3xl shadow-xl p-10">
+
+      <h2 class="text-3xl font-bold text-center mb-8">
+
+        Simulasi Pembiayaan
+
+      </h2>
+
+      <div class="space-y-4">
+
+        <input type="number"
+               id="nominal"
+               placeholder="Nominal Pembiayaan"
+               class="w-full border p-4 rounded-xl">
+
+        <input type="number"
+               id="tenor"
+               placeholder="Tenor (bulan)"
+               class="w-full border p-4 rounded-xl">
+
+        <button onclick="hitung()"
+                class="w-full bg-green-600 hover:bg-green-700 text-white p-4 rounded-xl font-semibold">
+
+          Hitung Simulasi
+
+        </button>
+
+        <div id="hasil" class="hidden bg-slate-100 p-6 rounded-xl"></div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="faq" class="py-24 bg-white">
+
+  <div class="max-w-4xl mx-auto px-6">
+
+    <h2 class="text-4xl font-bold text-center mb-12">
+
+      Pertanyaan Umum
+
+    </h2>
+
+    <div class="space-y-4">
+
+      <details class="bg-slate-100 rounded-2xl p-6">
+        <summary>Bagaimana cara menjadi anggota?</summary>
+        <p class="mt-4 text-slate-600">
+          Hubungi admin melalui WhatsApp atau datang langsung ke kantor koperasi.
+        </p>
+      </details>
+
+      <details class="bg-slate-100 rounded-2xl p-6">
+        <summary>Apakah koperasi menggunakan bunga?</summary>
+        <p class="mt-4 text-slate-600">
+          Tidak. Seluruh transaksi menggunakan akad syariah.
+        </p>
+      </details>
+
+      <details class="bg-slate-100 rounded-2xl p-6">
+        <summary>Apa saja syarat pembiayaan?</summary>
+        <p class="mt-4 text-slate-600">
+          Anggota aktif, melengkapi dokumen identitas, dan memenuhi persyaratan pembiayaan.
+        </p>
+      </details>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="kontak" class="py-24">
+
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10">
+
+    <div>
+
+      <h2 class="text-4xl font-bold">
+        Hubungi Kami
+      </h2>
+
+      <div class="mt-8 space-y-5">
+
+        <div class="flex gap-4">
+          <i class="fa-solid fa-phone text-green-600 text-xl"></i>
+          <p>0853-5172-2909</p>
+        </div>
+
+        <div class="flex gap-4">
+          <i class="fa-solid fa-envelope text-green-600 text-xl"></i>
+          <p>info@binaummah.co.id</p>
+        </div>
+
+        <div class="flex gap-4">
+          <i class="fa-solid fa-location-dot text-green-600 text-xl"></i>
+          <p>Sukabumi, Jawa Barat</p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <iframe
+      class="w-full h-80 rounded-3xl"
+      src="https://maps.google.com/maps?q=Sukabumi&t=&z=13&ie=UTF8&iwloc=&output=embed">
+    </iframe>
+
+  </div>
+
+</section>
+
+<footer class="bg-green-800 text-white py-10">
+
+  <div class="max-w-7xl mx-auto px-6 text-center">
+
+    <h3 class="text-2xl font-bold">
+
+      Koperasi Syariah Bina Ummah
+
+    </h3>
+
+    <p class="mt-3 text-green-100">
+
+      Berkembang Bersama Dalam Kebaikan
+
+    </p>
+
+    <p class="mt-6 text-sm text-green-200">
+
+      © 2026 Koperasi Syariah Bina Ummah
+
+    </p>
+
+  </div>
+
+</footer>
+
+<a href="https://wa.me/6285351722909"
+   target="_blank"
+   class="fixed bottom-6 right-6 bg-green-500 w-16 h-16 rounded-full flex items-center justify-center text-white text-3xl shadow-2xl floating">
+
+  <i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+AOS.init({
+  duration:1000
+});
+
+function hitung(){
+
+  let nominal = Number(document.getElementById('nominal').value);
+  let tenor = Number(document.getElementById('tenor').value);
+
+  if(!nominal || !tenor){
+    alert('Silakan isi nominal dan tenor.');
+    return;
+  }
+
+  let margin = nominal * 0.1;
+  let total = nominal + margin;
+  let angsuran = total / tenor;
+
+  let hasil = document.getElementById('hasil');
+
+  hasil.classList.remove('hidden');
+
+  hasil.innerHTML = `
+    <p><strong>Total Pembiayaan:</strong> Rp ${total.toLocaleString('id-ID')}</p>
+    <p class="mt-2"><strong>Estimasi Angsuran:</strong> Rp ${Math.round(angsuran).toLocaleString('id-ID')} / bulan</p>
+  `;
+}
+</script>
+
+</body>
+</html>
